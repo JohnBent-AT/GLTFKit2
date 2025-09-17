@@ -1,12 +1,11 @@
-//swift-tools-version: 5.5
+//swift-tools-version: 6.0
 
 import PackageDescription
 
 let package = Package(
     name: "GLTFKit2",
     platforms: [
-        .macOS("11.0"), .macCatalyst("14.0"), .iOS("12.1"), .tvOS("12.1")
-        // Note: visionOS("1.0") is also supported, but we can't require Swift tools version 5.9 yet.
+        .macOS("11.0"), .macCatalyst("14.0"), .iOS("12.1"), .tvOS("12.1"), .visionOS("1.0")
     ],
     products: [
         .library(name: "GLTFKit2",
